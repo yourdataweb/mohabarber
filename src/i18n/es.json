@@ -1,0 +1,211 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand_sub": "Barberia · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La tienda",
+    "s2": "Qué encontrarás",
+    "s3": "Cómo comprar",
+    "s4": "Detrás del mostrador",
+    "s5": "Opiniones",
+    "contact": "Contacto",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Av. de Francesc Macià, 159, local 5 · Vilanova i la Geltrú",
+    "title": "Barberia a l'Avinguda Francesc Macià",
+    "subtitle": "Cortes de hombre hechos con tiempo y cuidado del detalle. Degradados, barba y el repaso que hace que el corte aguante semanas.",
+    "ctaPrimary": "Llamar a la tienda",
+    "ctaSecondary": "Cómo llegar",
+    "fact1": "Cortes y degradados",
+    "fact2": "Barba y afeitado",
+    "fact3": "Con cita o pasando",
+    "viewOnGoogle": "Ver la ficha en Google",
+    "photoAlt": "Interior de la barbería, con la silla y el espejo",
+    "photoCredit": "Foto",
+    "headline": "Barbería en la Avinguda Francesc Macià"
+  },
+  "about": {
+    "eyebrow": "La tienda",
+    "title": "Una barbería que se toma su tiempo",
+    "lead": "Moha Barber es una barbería en la Avinguda de Francesc Macià, en Vilanova. Hace cortes de hombre, degradados y barba.",
+    "body1": "Un buen degradado no se hace en cinco minutos. Aquí se trabaja con máquina y tijera, mirando cómo crece el pelo y cómo cae sobre la cara, y se repasa el detalle hasta que el corte queda limpio.",
+    "body2": "Los clientes destacan el tiempo que se dedica a cada corte y el trato: alguien que escucha qué quieres, que trabaja con cuidado y que hace que el rato en la barbería sea agradable.",
+    "fact1Label": "On som",
+    "fact1Value": "Av. de Francesc Macià",
+    "fact2Label": "Serveis",
+    "fact2Value": "Tall i barba",
+    "fact3Label": "Cita",
+    "fact3Value": "Recomanada",
+    "fact4Label": "Tracte",
+    "fact4Value": "Proper"
+  },
+  "features": {
+    "eyebrow": "Qué encontrarás",
+    "title": "Lo que se hace en la barbería",
+    "lead": "Corte, barba y los retoques que hacen que el conjunto quede bien.",
+    "items": {
+      "p1": {
+        "title": "Corte de hombre",
+        "text": "Con máquina y tijera, con el degradado que pide la forma de la cabeza."
+      },
+      "p2": {
+        "title": "Degradados",
+        "text": "Fade limpio y progresivo, con la línea bien marcada."
+      },
+      "p3": {
+        "title": "Barba",
+        "text": "Perfilar, igualar y dejar la barba con la forma que te va bien."
+      },
+      "p4": {
+        "title": "Afeitado",
+        "text": "Con navaja y toalla caliente, para el ritual completo."
+      },
+      "p5": {
+        "title": "Corte infantil",
+        "text": "Con paciencia y sin prisas, para que el primer corte no sea malo."
+      },
+      "p6": {
+        "title": "Retoques",
+        "text": "Para repasar la línea del cuello o las patillas entre corte y corte."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Cómo comprar",
+    "title": "Cómo es venir aquí",
+    "lead": "Con cita o pasando, según el día. Este es el camino habitual.",
+    "note": "Si tienes que cambiar la hora, avisa con margen: el tiempo de tu cita es el de otra persona.",
+    "items": {
+      "s1": {
+        "title": "Pides hora",
+        "text": "Por teléfono o pasando por la barbería."
+      },
+      "s2": {
+        "title": "Se habla del corte",
+        "text": "Qué llevabas, qué quieres y qué aguanta tu pelo."
+      },
+      "s3": {
+        "title": "Se corta",
+        "text": "Con el tiempo que necesita, sin prisas."
+      },
+      "s4": {
+        "title": "Sales con el cómo",
+        "text": "Cómo mantener el corte y cuándo volver."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Detrás del mostrador",
+    "title": "El tiempo es lo que hace el corte",
+    "text": "El corte de hombre depende de cómo crece el pelo y de la forma de la cabeza. Por eso se trabaja con máquina y tijera según el caso, y se aconseja cómo mantenerlo entre visita y visita.",
+    "note": "Si es la primera vez, trae una foto o explica cómo te cortabas antes: ayuda a acertar el resultado.",
+    "chip1": "Corte",
+    "chip2": "Degradado",
+    "chip3": "Barba",
+    "chip4": "Afeitado"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen los clientes",
+    "lead": "Opiniones publicadas en la ficha de Google de la tienda, reproducidas tal como las escribieron.",
+    "starsLabel": "{n} de 5 estrellas",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Leer todas las opiniones",
+    "items": {
+      "r1": {
+        "text": "Un barbero excelente. Le revivió el pelo a mi amigo, tiene mucho talento. Pasó de un aspecto descuidado a uno mucho mejor. ¡Que Dios bendiga tu negocio!",
+        "author": "Douglas Costa",
+        "meta": "Hace 3 semanas",
+        "stars": 5
+      },
+      "r2": {
+        "text": "Me hizo un corte excelente. Se tomó su tiempo, trabajó con mucho cuidado y le puso esfuerzo. Estoy más que contento con el resultado. Además, fue amable y cálido.",
+        "author": "Erdogan Karakoc",
+        "meta": "Hace 5 meses",
+        "stars": 5
+      },
+      "r3": {
+        "text": "Un sitio de confianza para cortarse. Siempre quedo bien y el trato es inmejorable.",
+        "author": "Cliente de Google",
+        "meta": "Hace un año",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Pasa por la tienda o llama",
+    "lead": "El teléfono es la vía más rápida para encontrar hora. Si prefieres pasarte, la barbería está en la Avinguda de Francesc Macià.",
+    "addressLabel": "Dirección",
+    "phoneNote": "Llamada directa a la tienda.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Ficha en Google",
+    "mapNote": "El mapa se carga cuando aceptas las cookies. También puedes abrir la ubicación directamente en Google Maps.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación de la tienda",
+    "ctaCall": "Llamar a la tienda",
+    "ctaDirections": "Indicaciones",
+    "whatsappCta": "Escribir por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Barbería en la Avinguda de Francesc Macià, Vilanova i la Geltrú.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "siteLink": "Ficha en Google",
+    "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
+  },
+  "meta": {
+    "title": "Moha Barber · Barberia a l'Avinguda Francesc Macià · Vilanova i la Geltrú",
+    "description": "Barberia a l'Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Talls d'home, degradats, barba i afaitat, amb temps i tracte proper.",
+    "ogAlt": "Moha Barber, barberia a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Barbería · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Aceptar",
+    "reject": "Solo esenciales",
+    "text": "Usamos cookies analíticas para saber cómo se consulta el sitio. Puedes aceptarlas o quedarte solo con las esenciales."
+  },
+  "a11y": {
+    "langSwitch": "Cambio de idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "features": [
+      "Tres idiomas: catalán, castellano e inglés",
+      "Preparada para Google y para los asistentes de IA",
+      "Tus opiniones reales de Google, ya incluidas",
+      "Hecha para el móvil, la tableta y el ordenador"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
