@@ -1,213 +1,212 @@
 {
- "lang": "en",
- "locale": "en_GB",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand_sub": "Barberia · Vilanova i la Geltrú",
- "nav": {
-  "s1": "The shop",
-  "s2": "What you'll find",
-  "s3": "How to buy",
-  "s4": "Behind the counter",
-  "s5": "Reviews",
-  "contact": "Contact",
-  "skip": "Skip to main content",
-  "label": "Main navigation"
- },
- "hero": {
-  "eyebrow": "Av. de Francesc Macià, 159, local 5 · Vilanova i la Geltrú",
-  "title": "Barberia a l'Avinguda Francesc Macià",
-  "subtitle": "Men's cuts done with time and attention to detail. Fades, beards, and the tidy-up that keeps a cut looking sharp for weeks.",
-  "ctaPrimary": "Call the shop",
-  "ctaSecondary": "Get directions",
-  "fact1": "Cuts and fades",
-  "fact2": "Beards and shaves",
-  "fact3": "By appointment or walk-in",
-  "viewOnGoogle": "See the Google listing",
-  "photoAlt": "Inside the barber shop, with the chair and mirror",
-  "photoCredit": "Photo",
-  "headline": "A barber shop on Avinguda Francesc Macià"
- },
- "about": {
-  "eyebrow": "The shop",
-  "title": "A barber shop that takes its time",
-  "lead": "Moha Barber is a barber shop on Avinguda de Francesc Macià in Vilanova. It does men's cuts, fades and beards.",
-  "body1": "A good fade is not a five-minute job. Here the work is done with clippers and scissors, watching how the hair grows and how it falls on the face, and the detail is gone over until the cut is clean.",
-  "body2": "Clients highlight the time given to each cut and the manner: someone who listens to what you want, works carefully, and makes the half hour in the chair pleasant.",
-  "fact1Label": "On som",
-  "fact1Value": "Av. de Francesc Macià",
-  "fact2Label": "Serveis",
-  "fact2Value": "Tall i barba",
-  "fact3Label": "Cita",
-  "fact3Value": "Recomanada",
-  "fact4Label": "Tracte",
-  "fact4Value": "Proper"
- },
- "features": {
-  "eyebrow": "What you'll find",
-  "title": "What the barber shop does",
-  "lead": "Cuts, beards and the tidy-ups that make the whole thing work.",
-  "items": {
-   "p1": {
-    "title": "Men's cut",
-    "text": "With clippers and scissors, and the fade the shape of the head asks for."
-   },
-   "p2": {
-    "title": "Fades",
-    "text": "A clean, progressive fade with the line properly marked."
-   },
-   "p3": {
-    "title": "Beard",
-    "text": "Shaped, evened out and left in the form that suits you."
-   },
-   "p4": {
-    "title": "Shave",
-    "text": "With a razor and a hot towel, for the full ritual."
-   },
-   "p5": {
-    "title": "Kids' cut",
-    "text": "Patiently and unhurried, so the first cut is not a bad one."
-   },
-   "p6": {
-    "title": "Tidy-up",
-    "text": "For the neckline or sideburns between cuts."
-   }
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Barberia · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The shop",
+    "s2": "What you'll find",
+    "s3": "How to buy",
+    "s4": "Behind the counter",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Av. de Francesc Macià, 159, local 5 · Vilanova i la Geltrú",
+    "title": "Barberia a l'Avinguda Francesc Macià",
+    "subtitle": "Men's cuts done with time and attention to detail. Fades, beards, and the tidy-up that keeps a cut looking sharp for weeks.",
+    "ctaPrimary": "Call the shop",
+    "ctaSecondary": "Get directions",
+    "fact1": "Cuts and fades",
+    "fact2": "Beards and shaves",
+    "fact3": "By appointment or walk-in",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Inside the barber shop, with the chair and mirror",
+    "photoCredit": "Photo",
+    "headline": "A barber shop on Avinguda Francesc Macià"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "A barber shop that takes its time",
+    "lead": "Moha Barber is a barber shop on Avinguda de Francesc Macià in Vilanova. It does men's cuts, fades and beards.",
+    "body1": "A good fade is not a five-minute job. Here the work is done with clippers and scissors, watching how the hair grows and how it falls on the face, and the detail is gone over until the cut is clean.",
+    "body2": "Clients highlight the time given to each cut and the manner: someone who listens to what you want, works carefully, and makes the half hour in the chair pleasant.",
+    "fact1Label": "On som",
+    "fact1Value": "Av. de Francesc Macià",
+    "fact2Label": "Serveis",
+    "fact2Value": "Tall i barba",
+    "fact3Label": "Cita",
+    "fact3Value": "Recomanada",
+    "fact4Label": "Tracte",
+    "fact4Value": "Proper"
+  },
+  "features": {
+    "eyebrow": "What you'll find",
+    "title": "What the barber shop does",
+    "lead": "Cuts, beards and the tidy-ups that make the whole thing work.",
+    "items": {
+      "p1": {
+        "title": "Men's cut",
+        "text": "With clippers and scissors, and the fade the shape of the head asks for."
+      },
+      "p2": {
+        "title": "Fades",
+        "text": "A clean, progressive fade with the line properly marked."
+      },
+      "p3": {
+        "title": "Beard",
+        "text": "Shaped, evened out and left in the form that suits you."
+      },
+      "p4": {
+        "title": "Shave",
+        "text": "With a razor and a hot towel, for the full ritual."
+      },
+      "p5": {
+        "title": "Kids' cut",
+        "text": "Patiently and unhurried, so the first cut is not a bad one."
+      },
+      "p6": {
+        "title": "Tidy-up",
+        "text": "For the neckline or sideburns between cuts."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "How to buy",
+    "title": "What coming in is like",
+    "lead": "By appointment or by dropping in, depending on the day. This is the usual path.",
+    "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
+    "items": {
+      "s1": {
+        "title": "You book",
+        "text": "By phone or by dropping into the shop."
+      },
+      "s2": {
+        "title": "You talk about the cut",
+        "text": "What you had, what you want, and what your hair will do."
+      },
+      "s3": {
+        "title": "The cut happens",
+        "text": "With the time it needs, unhurried."
+      },
+      "s4": {
+        "title": "You leave knowing how",
+        "text": "How to keep the shape and when to come back."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Behind the counter",
+    "title": "Time is what makes the cut",
+    "text": "A men's cut depends on how the hair grows and the shape of the head. So clippers and scissors are used according to the case, and you are told how to keep it between visits.",
+    "note": "If it is your first time, bring a photo or say how you used to have it cut: it helps get the result right.",
+    "chip1": "Cut",
+    "chip2": "Fade",
+    "chip3": "Beard",
+    "chip4": "Shave"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "A truly excellent barber. He revived my friend's hair, he is really talented. He went from looking scruffy to looking great. May God bless your business!",
+        "author": "Douglas Costa",
+        "meta": "3 weeks ago",
+        "stars": 5
+      },
+      "r2": {
+        "text": "He gave me an excellent haircut. He took his time, worked very carefully, and really put in the effort. I am more than happy with the result. On top of that, he was friendly and warm.",
+        "author": "Erdogan Karakoc",
+        "meta": "5 months ago",
+        "stars": 5
+      },
+      "r3": {
+        "text": "A place I trust for a haircut. I always come out well and the service could not be better.",
+        "author": "Google customer",
+        "meta": "a year ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Drop by or call",
+    "lead": "The phone is the quickest way to find a slot. If you prefer to drop in, the shop is on Avinguda de Francesc Macià.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the shop.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the shop location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Barber shop on Avinguda de Francesc Macià, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Moha Barber · Barberia a l'Avinguda Francesc Macià · Vilanova i la Geltrú",
+    "description": "Barberia a l'Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Talls d'home, degradats, barba i afaitat, amb temps i tracte proper.",
+    "ogAlt": "Moha Barber, barberia a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Barber shop · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "menu": {
-  "eyebrow": "How to buy",
-  "title": "What coming in is like",
-  "lead": "By appointment or by dropping in, depending on the day. This is the usual path.",
-  "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
-  "items": {
-   "s1": {
-    "title": "You book",
-    "text": "By phone or by dropping into the shop."
-   },
-   "s2": {
-    "title": "You talk about the cut",
-    "text": "What you had, what you want, and what your hair will do."
-   },
-   "s3": {
-    "title": "The cut happens",
-    "text": "With the time it needs, unhurried."
-   },
-   "s4": {
-    "title": "You leave knowing how",
-    "text": "How to keep the shape and when to come back."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Behind the counter",
-  "title": "Time is what makes the cut",
-  "text": "A men's cut depends on how the hair grows and the shape of the head. So clippers and scissors are used according to the case, and you are told how to keep it between visits.",
-  "note": "If it is your first time, bring a photo or say how you used to have it cut: it helps get the result right.",
-  "chip1": "Cut",
-  "chip2": "Fade",
-  "chip3": "Beard",
-  "chip4": "Shave"
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "What customers say",
-  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-  "starsLabel": "{n} out of 5 stars",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all reviews",
-  "items": {
-   "r1": {
-    "text": "A truly excellent barber. He revived my friend's hair, he is really talented. He went from looking scruffy to looking great. May God bless your business!",
-    "author": "Douglas Costa",
-    "meta": "3 weeks ago",
-    "stars": 5
-   },
-   "r2": {
-    "text": "He gave me an excellent haircut. He took his time, worked very carefully, and really put in the effort. I am more than happy with the result. On top of that, he was friendly and warm.",
-    "author": "Erdogan Karakoc",
-    "meta": "5 months ago",
-    "stars": 5
-   },
-   "r3": {
-    "text": "A place I trust for a haircut. I always come out well and the service could not be better.",
-    "author": "Google customer",
-    "meta": "a year ago",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contact",
-  "title": "Drop by or call",
-  "lead": "The phone is the quickest way to find a slot. If you prefer to drop in, the shop is on Avinguda de Francesc Macià.",
-  "addressLabel": "Address",
-  "phoneNote": "Direct line to the shop.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Google listing",
-  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the shop location",
-  "ctaCall": "Call the shop",
-  "ctaDirections": "Directions",
-  "whatsappCta": "Message on WhatsApp"
- },
- "footer": {
-  "tagline": "Barber shop on Avinguda de Francesc Macià, Vilanova i la Geltrú.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "siteLink": "Google listing",
-  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
- },
- "meta": {
-  "title": "Moha Barber · Barberia a l'Avinguda Francesc Macià · Vilanova i la Geltrú",
-  "description": "Barberia a l'Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Talls d'home, degradats, barba i afaitat, amb temps i tracte proper.",
-  "ogAlt": "Moha Barber, barberia a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Barber shop · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Cookies",
-  "accept": "Accept",
-  "reject": "Essentials only",
-  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
- },
- "a11y": {
-  "langSwitch": "Language switch",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Building it from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That is €10 a month, all included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll take it",
-  "ctaPhone": "Call and keep it",
-  "ctaMail": "Write and keep it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What is this website?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }

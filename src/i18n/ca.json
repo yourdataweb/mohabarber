@@ -1,212 +1,211 @@
 {
- "lang": "ca",
- "locale": "ca_ES",
- "ogLocale": "ca_ES",
- "pathPrefix": "./",
- "countryName": "Espanya",
- "brand_sub": "Barberia · Vilanova i la Geltrú",
- "nav": {
-  "s1": "La botiga",
-  "s2": "Què hi trobaràs",
-  "s3": "Com comprar",
-  "s4": "Darrere el taulell",
-  "s5": "Opinions",
-  "contact": "Contacte",
-  "skip": "Ves al contingut principal",
-  "label": "Navegació principal"
- },
- "hero": {
-  "eyebrow": "Av. de Francesc Macià, 159, local 5 · Vilanova i la Geltrú",
-  "title": "Barberia a l'Avinguda Francesc Macià",
-  "subtitle": "Talls d'home fets amb temps i amb cura del detall. Degradats, barba i el repàs que fa que el tall aguanti setmanes.",
-  "ctaPrimary": "Trucar a la botiga",
-  "ctaSecondary": "Com arribar-hi",
-  "fact1": "Talls i degradats",
-  "fact2": "Barba i afaitat",
-  "fact3": "Amb cita o passant",
-  "viewOnGoogle": "Veure la fitxa a Google",
-  "photoAlt": "Interior de la barberia, amb la cadira i el mirall",
-  "photoCredit": "Foto"
- },
- "about": {
-  "eyebrow": "La botiga",
-  "title": "Una barberia que es pren el temps",
-  "lead": "Moha Barber és una barberia a l'Avinguda de Francesc Macià, a Vilanova. Fa talls d'home, degradats i barba.",
-  "body1": "Un bon degradat no es fa en cinc minuts. Aquí es treballa amb màquina i tisora, mirant com creix el cabell i com cau sobre la cara, i es repassa el detall fins que el tall queda net.",
-  "body2": "Els clients en destaquen el temps que es dedica a cada tall i el tracte: algú que escolta què vols, que treballa amb cura i que fa que l'estona a la barberia sigui agradable.",
-  "fact1Label": "On som",
-  "fact1Value": "Av. de Francesc Macià",
-  "fact2Label": "Serveis",
-  "fact2Value": "Tall i barba",
-  "fact3Label": "Cita",
-  "fact3Value": "Recomanada",
-  "fact4Label": "Tracte",
-  "fact4Value": "Proper"
- },
- "features": {
-  "eyebrow": "Què hi trobaràs",
-  "title": "El que es fa a la barberia",
-  "lead": "Tall, barba i els retocs que fan que el conjunt quedi bé.",
-  "items": {
-   "p1": {
-    "title": "Tall d'home",
-    "text": "Amb màquina i tisora, amb el degradat que demana la forma del cap."
-   },
-   "p2": {
-    "title": "Degradats",
-    "text": "Fade net i progressiu, amb la línia ben marcada."
-   },
-   "p3": {
-    "title": "Barba",
-    "text": "Perfilar, igualar i deixar la barba amb la forma que et va bé."
-   },
-   "p4": {
-    "title": "Afaitat",
-    "text": "Amb navalla i tovallola calenta, per al ritual sencer."
-   },
-   "p5": {
-    "title": "Tall infantil",
-    "text": "Amb paciència i sense presses, perquè el primer tall no sigui dolent."
-   },
-   "p6": {
-    "title": "Retocs",
-    "text": "Per repassar la línia del coll o les patilles entre tall i tall."
-   }
+  "lang": "ca",
+  "locale": "ca_ES",
+  "ogLocale": "ca_ES",
+  "pathPrefix": "./",
+  "countryName": "Espanya",
+  "brand_sub": "Barberia · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "La botiga",
+    "s2": "Què hi trobaràs",
+    "s3": "Com comprar",
+    "s4": "Darrere el taulell",
+    "s5": "Opinions",
+    "contact": "Contacte",
+    "skip": "Ves al contingut principal",
+    "label": "Navegació principal"
+  },
+  "hero": {
+    "eyebrow": "Av. de Francesc Macià, 159, local 5 · Vilanova i la Geltrú",
+    "title": "Barberia a l'Avinguda Francesc Macià",
+    "subtitle": "Talls d'home fets amb temps i amb cura del detall. Degradats, barba i el repàs que fa que el tall aguanti setmanes.",
+    "ctaPrimary": "Trucar a la botiga",
+    "ctaSecondary": "Com arribar-hi",
+    "fact1": "Talls i degradats",
+    "fact2": "Barba i afaitat",
+    "fact3": "Amb cita o passant",
+    "viewOnGoogle": "Veure la fitxa a Google",
+    "photoAlt": "Interior de la barberia, amb la cadira i el mirall",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "La botiga",
+    "title": "Una barberia que es pren el temps",
+    "lead": "Moha Barber és una barberia a l'Avinguda de Francesc Macià, a Vilanova. Fa talls d'home, degradats i barba.",
+    "body1": "Un bon degradat no es fa en cinc minuts. Aquí es treballa amb màquina i tisora, mirant com creix el cabell i com cau sobre la cara, i es repassa el detall fins que el tall queda net.",
+    "body2": "Els clients en destaquen el temps que es dedica a cada tall i el tracte: algú que escolta què vols, que treballa amb cura i que fa que l'estona a la barberia sigui agradable.",
+    "fact1Label": "On som",
+    "fact1Value": "Av. de Francesc Macià",
+    "fact2Label": "Serveis",
+    "fact2Value": "Tall i barba",
+    "fact3Label": "Cita",
+    "fact3Value": "Recomanada",
+    "fact4Label": "Tracte",
+    "fact4Value": "Proper"
+  },
+  "features": {
+    "eyebrow": "Què hi trobaràs",
+    "title": "El que es fa a la barberia",
+    "lead": "Tall, barba i els retocs que fan que el conjunt quedi bé.",
+    "items": {
+      "p1": {
+        "title": "Tall d'home",
+        "text": "Amb màquina i tisora, amb el degradat que demana la forma del cap."
+      },
+      "p2": {
+        "title": "Degradats",
+        "text": "Fade net i progressiu, amb la línia ben marcada."
+      },
+      "p3": {
+        "title": "Barba",
+        "text": "Perfilar, igualar i deixar la barba amb la forma que et va bé."
+      },
+      "p4": {
+        "title": "Afaitat",
+        "text": "Amb navalla i tovallola calenta, per al ritual sencer."
+      },
+      "p5": {
+        "title": "Tall infantil",
+        "text": "Amb paciència i sense presses, perquè el primer tall no sigui dolent."
+      },
+      "p6": {
+        "title": "Retocs",
+        "text": "Per repassar la línia del coll o les patilles entre tall i tall."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Com comprar",
+    "title": "Com és venir-hi",
+    "lead": "Amb cita o passant, segons el dia. Aquest és el camí habitual.",
+    "note": "Si has de canviar l'hora, avisa amb marge: el temps de la teva cita és el d'algú altre.",
+    "items": {
+      "s1": {
+        "title": "Demanes hora",
+        "text": "Per telèfon o passant per la barberia."
+      },
+      "s2": {
+        "title": "Es parla del tall",
+        "text": "Què portaves, què vols i què aguanta el teu cabell."
+      },
+      "s3": {
+        "title": "Es talla",
+        "text": "Amb el temps que necessita, sense presses."
+      },
+      "s4": {
+        "title": "Surt amb el com",
+        "text": "Com mantenir el tall i quan tornar."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Darrere el taulell",
+    "title": "El temps és el que fa el tall",
+    "text": "El tall d'home depèn de com creix el pèl i de la forma del cap. Per això es treballa amb màquina i tisora segons el cas, i s'aconsella com mantenir-ho entre visita i visita.",
+    "note": "Si és el primer cop, porta una foto o explica com et tallaves abans: ajuda a encertar el resultat.",
+    "chip1": "Tall",
+    "chip2": "Degradat",
+    "chip3": "Barba",
+    "chip4": "Afaitat"
+  },
+  "reviews": {
+    "eyebrow": "Opinions",
+    "title": "El que diuen els clients",
+    "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
+    "starsLabel": "{n} de 5 estrelles",
+    "reviewsWord": "opinions",
+    "onGoogle": "a Google",
+    "readAll": "Llegir totes les opinions",
+    "items": {
+      "r1": {
+        "text": "Un barber excel·lent. Li va revifar els cabells al meu amic, té molt de talent. Va passar d'un aspecte descuidat a un de molt millor. Que Déu beneeixi el teu negoci!",
+        "author": "Douglas Costa",
+        "meta": "Fa 3 setmanes",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "Em va fer un tall excel·lent. Es va prendre el temps, va treballar amb molta cura i hi va posar esforç. Estic més que content amb el resultat. A més, va ser amable i càlid.",
+        "author": "Erdogan Karakoc",
+        "meta": "Fa 5 mesos",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Un lloc de confiança per tallar-se. Sempre quedo bé i el tracte és immillorable.",
+        "author": "Client de Google",
+        "meta": "Fa un any",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacte",
+    "title": "Passa per la botiga o truca",
+    "lead": "El telèfon és la via més ràpida per trobar hora. Si prefereixes passar-hi, la barberia és a l'Avinguda de Francesc Macià.",
+    "addressLabel": "Adreça",
+    "phoneNote": "Trucada directa a la botiga.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Fitxa a Google",
+    "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
+    "mapLoad": "Carregar el mapa",
+    "mapTitle": "Mapa amb la ubicació de la botiga",
+    "ctaCall": "Trucar a la botiga",
+    "ctaDirections": "Indicacions",
+    "whatsappCta": "Escriure per WhatsApp"
+  },
+  "footer": {
+    "tagline": "Barberia a l'Avinguda de Francesc Macià, Vilanova i la Geltrú.",
+    "navTitle": "Seccions",
+    "contactTitle": "Contacte",
+    "legalTitle": "Informació",
+    "siteLink": "Fitxa a Google",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
+  },
+  "meta": {
+    "title": "Moha Barber · Barberia a l'Avinguda Francesc Macià · Vilanova i la Geltrú",
+    "description": "Barberia a l'Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Talls d'home, degradats, barba i afaitat, amb temps i tracte proper.",
+    "ogAlt": "Moha Barber, barberia a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Barberia · Vilanova i la Geltrú"
+  },
+  "cookies": {
+    "policy": "Galetes",
+    "accept": "Acceptar",
+    "reject": "Només essencials",
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
+  },
+  "a11y": {
+    "langSwitch": "Canvi d'idioma",
+    "menuToggle": "Obre el menú"
+  },
+  "offer": {
+    "kicker": "L'hem fet a mida per al teu negoci",
+    "title": "Només has de decidir si la vols.",
+    "lead": "",
+    "priceWasLabel": "Fer-la des de zero",
+    "priceWas": "800 – 1.800 € + manteniment",
+    "priceNowLabel": "Amb nosaltres",
+    "priceNow": "120 €",
+    "priceNowNote": "l'any + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdomini i hosting inclòs",
+      "En català, castellà i anglès",
+      "Dissenyat per a mòbil, tauleta i ordinador",
+      "Amb una selecció de les millors resenyes dels teus clients a Google"
+    ],
+    "until": "En línia fins al",
+    "days": "Queden {n} dies",
+    "cta": "Me la quedo",
+    "ctaPhone": "Truca i queda-te-la",
+    "ctaMail": "Escriu-nos i queda-te-la",
+    "contact": "Parla amb algú de l'equip",
+    "call": "Truca'ns",
+    "close": "Tanca",
+    "pill": "Què passa amb aquesta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condicions",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "La teva web per"
   }
- },
- "menu": {
-  "eyebrow": "Com comprar",
-  "title": "Com és venir-hi",
-  "lead": "Amb cita o passant, segons el dia. Aquest és el camí habitual.",
-  "note": "Si has de canviar l'hora, avisa amb marge: el temps de la teva cita és el d'algú altre.",
-  "items": {
-   "s1": {
-    "title": "Demanes hora",
-    "text": "Per telèfon o passant per la barberia."
-   },
-   "s2": {
-    "title": "Es parla del tall",
-    "text": "Què portaves, què vols i què aguanta el teu cabell."
-   },
-   "s3": {
-    "title": "Es talla",
-    "text": "Amb el temps que necessita, sense presses."
-   },
-   "s4": {
-    "title": "Surt amb el com",
-    "text": "Com mantenir el tall i quan tornar."
-   }
-  }
- },
- "aside": {
-  "eyebrow": "Darrere el taulell",
-  "title": "El temps és el que fa el tall",
-  "text": "El tall d'home depèn de com creix el pèl i de la forma del cap. Per això es treballa amb màquina i tisora segons el cas, i s'aconsella com mantenir-ho entre visita i visita.",
-  "note": "Si és el primer cop, porta una foto o explica com et tallaves abans: ajuda a encertar el resultat.",
-  "chip1": "Tall",
-  "chip2": "Degradat",
-  "chip3": "Barba",
-  "chip4": "Afaitat"
- },
- "reviews": {
-  "eyebrow": "Opinions",
-  "title": "El que diuen els clients",
-  "lead": "Opinions publicades a la fitxa de Google de la botiga, reproduïdes tal com les van escriure.",
-  "starsLabel": "{n} de 5 estrelles",
-  "reviewsWord": "opinions",
-  "onGoogle": "a Google",
-  "readAll": "Llegir totes les opinions",
-  "items": {
-   "r1": {
-    "text": "Un barber excel·lent. Li va revifar els cabells al meu amic, té molt de talent. Va passar d'un aspecte descuidat a un de molt millor. Que Déu beneeixi el teu negoci!",
-    "author": "Douglas Costa",
-    "meta": "Fa 3 setmanes",
-    "stars": "5"
-   },
-   "r2": {
-    "text": "Em va fer un tall excel·lent. Es va prendre el temps, va treballar amb molta cura i hi va posar esforç. Estic més que content amb el resultat. A més, va ser amable i càlid.",
-    "author": "Erdogan Karakoc",
-    "meta": "Fa 5 mesos",
-    "stars": "5"
-   },
-   "r3": {
-    "text": "Un lloc de confiança per tallar-se. Sempre quedo bé i el tracte és immillorable.",
-    "author": "Client de Google",
-    "meta": "Fa un any",
-    "stars": "5"
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Contacte",
-  "title": "Passa per la botiga o truca",
-  "lead": "El telèfon és la via més ràpida per trobar hora. Si prefereixes passar-hi, la barberia és a l'Avinguda de Francesc Macià.",
-  "addressLabel": "Adreça",
-  "phoneNote": "Trucada directa a la botiga.",
-  "plusCodeLabel": "Plus code",
-  "listingLabel": "Fitxa a Google",
-  "mapNote": "El mapa es carrega quan acceptes les galetes. També pots obrir la ubicació directament a Google Maps.",
-  "mapLoad": "Carregar el mapa",
-  "mapTitle": "Mapa amb la ubicació de la botiga",
-  "ctaCall": "Trucar a la botiga",
-  "ctaDirections": "Indicacions",
-  "whatsappCta": "Escriure per WhatsApp"
- },
- "footer": {
-  "tagline": "Barberia a l'Avinguda de Francesc Macià, Vilanova i la Geltrú.",
-  "navTitle": "Seccions",
-  "contactTitle": "Contacte",
-  "legalTitle": "Informació",
-  "siteLink": "Fitxa a Google",
-  "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
- },
- "meta": {
-  "title": "Moha Barber · Barberia a l'Avinguda Francesc Macià · Vilanova i la Geltrú",
-  "description": "Barberia a l'Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Talls d'home, degradats, barba i afaitat, amb temps i tracte proper.",
-  "ogAlt": "Moha Barber, barberia a Vilanova i la Geltrú"
- },
- "brand": {
-  "sub": "Barberia · Vilanova i la Geltrú"
- },
- "cookies": {
-  "policy": "Galetes",
-  "accept": "Acceptar",
-  "reject": "Només essencials",
-  "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
- },
- "a11y": {
-  "langSwitch": "Canvi d'idioma",
-  "menuToggle": "Obre el menú"
- },
- "offer": {
-  "kicker": "L'hem fet a mida per al teu negoci",
-  "title": "Només has de decidir si la vols.",
-  "lead": "",
-  "priceWasLabel": "Fer-la des de zero",
-  "priceWas": "800 – 1.800 € + manteniment",
-  "priceNowLabel": "Amb nosaltres",
-  "priceNow": "120 €",
-  "priceNowNote": "l'any + IVA",
-  "priceEquiv": "Són 10 € al mes, tot inclòs.",
-  "features": [
-   "La teva adreça, el telèfon i el teu horari, tal com són",
-   "Les teves opinions de Google, sense inventar-ne cap",
-   "En català, castellà i anglès",
-   "Subdomini i hosting inclòs",
-   "Dissenyat per a mòbil, tauleta i ordinador"
-  ],
-  "until": "En línia fins al",
-  "days": "Queden {n} dies",
-  "cta": "Me la quedo",
-  "ctaPhone": "Truca i queda-te-la",
-  "ctaMail": "Escriu-nos i queda-te-la",
-  "contact": "Parla amb algú de l'equip",
-  "call": "Truca'ns",
-  "close": "Tanca",
-  "pill": "Què passa amb aquesta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condicions",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "La teva web per"
- }
 }
