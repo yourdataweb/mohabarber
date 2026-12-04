@@ -3,8 +3,8 @@
   "short_name": "Moha Barber",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#faf9f8",
-  "theme_color": "#131115",
+  "background_color": "#fbf8f7",
+  "theme_color": "#221a22",
   "icons": [
     {
       "src": "assets/img/icon-192.png",
