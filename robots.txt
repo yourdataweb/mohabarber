@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohabarber.vilanovailageltru.info/sitemap.xml
+Sitemap: https://moha-barber.vilanovailageltru.info/sitemap.xml

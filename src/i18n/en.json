@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Barberia · Vilanova i la Geltrú",
+  "brand_sub": "Barber shop · Vilanova i la Geltrú",
   "nav": {
     "s1": "The shop",
     "s2": "What you'll find",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "eyebrow": "Av. de Francesc Macià, 159, local 5 · Vilanova i la Geltrú",
-    "title": "Barberia a l'Avinguda Francesc Macià",
+    "title": "Barber shop on Avinguda Francesc Macià",
     "subtitle": "Men's cuts done with time and attention to detail. Fades, beards, and the tidy-up that keeps a cut looking sharp for weeks.",
     "ctaPrimary": "Call the shop",
     "ctaSecondary": "Get directions",
@@ -35,14 +35,14 @@
     "lead": "Moha Barber is a barber shop on Avinguda de Francesc Macià in Vilanova. It does men's cuts, fades and beards.",
     "body1": "A good fade is not a five-minute job. Here the work is done with clippers and scissors, watching how the hair grows and how it falls on the face, and the detail is gone over until the cut is clean.",
     "body2": "Clients highlight the time given to each cut and the manner: someone who listens to what you want, works carefully, and makes the half hour in the chair pleasant.",
-    "fact1Label": "On som",
+    "fact1Label": "Where we are",
     "fact1Value": "Av. de Francesc Macià",
-    "fact2Label": "Serveis",
-    "fact2Value": "Tall i barba",
-    "fact3Label": "Cita",
-    "fact3Value": "Recomanada",
-    "fact4Label": "Tracte",
-    "fact4Value": "Proper",
+    "fact2Label": "Services",
+    "fact2Value": "Cut and beard",
+    "fact3Label": "Appointment",
+    "fact3Value": "Recommended",
+    "fact4Label": "Service",
+    "fact4Value": "Friendly",
     "illustrationAlt": "Illustration of a salon corner with mirror, chair and shelves"
   },
   "features": {
@@ -163,9 +163,9 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Moha Barber · Barberia a l'Avinguda Francesc Macià · Vilanova i la Geltrú",
-    "description": "Barberia a l'Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Talls d'home, degradats, barba i afaitat, amb temps i tracte proper.",
-    "ogAlt": "Moha Barber, barberia a Vilanova i la Geltrú"
+    "title": "Moha Barber · Barber shop on Avinguda Francesc Macià · Vilanova i la Geltrú",
+    "description": "Barber shop at Avinguda de Francesc Macià, 159, Vilanova i la Geltrú. Men's cuts, fades, beard and shave, with time and a friendly touch.",
+    "ogAlt": "Moha Barber, barber shop in Vilanova i la Geltrú"
   },
   "brand": {
     "sub": "Barber shop · Vilanova i la Geltrú"
@@ -189,7 +189,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +207,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

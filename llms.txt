@@ -48,11 +48,11 @@ Amb cita o passant, segons el dia. Aquest és el camí habitual.
 
 ## Languages
 
-- [Català](https://mohabarber.vilanovailageltru.info/) — default
-- [Español](https://mohabarber.vilanovailageltru.info/es/)
-- [English](https://mohabarber.vilanovailageltru.info/en/)
+- [Català](https://moha-barber.vilanovailageltru.info/) — default
+- [Español](https://moha-barber.vilanovailageltru.info/es/)
+- [English](https://moha-barber.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://mohabarber.vilanovailageltru.info
-- Sitemap: https://mohabarber.vilanovailageltru.info/sitemap.xml
+- Home: https://moha-barber.vilanovailageltru.info
+- Sitemap: https://moha-barber.vilanovailageltru.info/sitemap.xml
